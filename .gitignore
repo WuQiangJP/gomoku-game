@@ -16,3 +16,7 @@ local.properties
 
 # リリース署名の認証情報（絶対にコミットしない）
 keystore.properties
+
+# 内部向けの開発メモ（ローカルに保持し、公開しない）
+AGENTS.md
+ROADMAP.md
